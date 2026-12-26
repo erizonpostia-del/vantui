@@ -1,0 +1,16 @@
+{
+  "extends": "../../packages/vantui/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "skipLibCheck": true,
+    "paths": {
+      "*": ["node_modules/@types/*", "node_modules/*"]
+    },
+    "types": ["node", "react"]
+  },
+  "include": [
+    "../../packages/vantui/global.d.ts",
+    "../../packages/vantui/src/area/index.tsx",
+    "../../packages/vantui/src/picker/index.tsx"
+  ]
+}
