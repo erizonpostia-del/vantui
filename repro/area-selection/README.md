@@ -20,4 +20,6 @@ npm run typecheck
 
 两个脚本直接编译仓库内的 Area、Picker、PickerColumn、Popup 和过渡逻辑。数据为虚构地名。第二组用 Taro 3.5.7 的 H5 React 适配器挂载 `taro-view-core`，在 jsdom 下触发点击并读取选中样式和确认事件。测试替代了 Taro 的 nextTick、遮罩、门户、图标和加载动画。没有运行完整 H5 应用、原生小程序或真机触控。两个脚本共用本目录的 `.fixture`，请顺序运行。
 
+另有独立的 [Taro 4.0.7 H5 对照应用](../area-taro4)，可以在浏览器中重跑外层 Popup、内置弹窗和确认事件的 17 项检查。
+
 本验证工具及对应补丁由账号持有人授权的 OpenAI Codex 编写，沿用仓库 MIT 许可。

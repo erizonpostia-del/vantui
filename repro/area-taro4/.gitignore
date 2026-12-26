@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.swc/
+.temp/
+src/fixture/
+.npm-cache/
+*.log
+.taro4.0/
